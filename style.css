@@ -1,0 +1,28 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #172f39; background: #f3f6f5; font: 1rem/1.5 system-ui, sans-serif }
+header, footer, .bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .8rem }
+header { background: #10373c; color: #fff; padding: 1.4rem 6%; font-weight: 750 }
+.hint, .label { font-size: .75rem; font-weight: 750; letter-spacing: .12em; color: #06726b }
+.hint { color: #a4eadb }
+main { width: min(91%, 960px); margin: clamp(2rem, 6vw, 4rem) auto }
+h1, h2, p { margin: 0 }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; margin: .55rem 0 1rem; letter-spacing: -.04em }
+h2 { font-size: 1.18rem }
+.intro { max-width: 70ch; color: #47616b; margin-bottom: 2rem }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1rem; align-items: start }
+section { padding: clamp(1rem, 4vw, 1.75rem); border: 1px solid #d5e0de; border-radius: 1.2rem; background: #fff; min-width: 0 }
+dl { display: grid; grid-template-columns: 2fr 3fr; row-gap: 1rem; margin: 1.75rem 0 }
+dt, footer, label { font-size: .9rem; color: #47616b }
+dd { font-weight: 650; margin: 0; overflow-wrap: anywhere }
+button, textarea { font: inherit; border-radius: .65rem; padding: .8rem 1rem }
+button { border: 0; background: #006a62; color: white; font-weight: 680; cursor: pointer }
+button:disabled { background: #546873; cursor: default }
+button:not(:disabled):hover { filter: brightness(.9) }
+:focus-visible { outline: 3px solid #bd5d0c; outline-offset: 3px }
+.plain { background: none; color: #006a62; font-size: .9rem; padding: .6rem 0; text-decoration: underline }
+textarea { display: block; resize: vertical; width: 100%; margin: .4rem 0 .8rem; color: inherit; border: 1px solid #879c9f }
+ol { list-style: none; padding: 0 .25rem; overflow: auto; max-height: 18rem }
+li { background: #daf6ee; border-radius: 1rem 1rem .2rem; padding: .7rem 1rem; margin: .55rem 0; white-space: pre-wrap; overflow-wrap: anywhere }
+small { display: block; margin-top: .3rem; text-align: right; color: #28645b }
+footer { margin-top: 1.25rem }
+input { accent-color: #006a62 }

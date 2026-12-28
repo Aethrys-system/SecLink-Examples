@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Atelier Horizon · Exemple SecLink Connector</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="example.js"></script>
+</head>
+<body>
+  <header><span>Atelier Horizon</span><span class="hint">AETHRYS · EXEMPLE LOCAL</span></header>
+  <main>
+    <p class="label">INTERVENTIONS / 024</p>
+    <h1>Préparer la livraison</h1>
+    <p class="intro">Essayez une conversation dans une fiche métier. Simulation hors ligne, sans SDK, sans chiffrement et sans envoi réel. Utilisez des données fictives.</p>
+    <div class="grid">
+      <section aria-labelledby="job" id="sheet">
+        <h2 id="job">Fiche d’intervention</h2>
+        <dl>
+          <dt>Destination</dt><dd>Atelier Nord</dd>
+          <dt>Créneau</dt><dd>14 h – 15 h</dd>
+          <dt>Statut</dt><dd>À confirmer</dd>
+          <dt>Contact</dt><dd>Camille · Logistique</dd>
+        </dl>
+        <button id="open" aria-controls="chat" aria-expanded="false">Contacter Camille →</button>
+      </section>
+      <section id="chat" aria-labelledby="contact" hidden>
+        <div class="bar"><h2 id="contact">Camille</h2><button class="plain" id="close">Fermer</button></div>
+        <label><input id="online" type="checkbox" checked> Connexion simulée disponible</label>
+        <ol id="thread" aria-label="Conversation fictive" aria-live="polite"></ol>
+        <form id="form">
+          <label for="draft">Message de démonstration</label>
+          <textarea id="draft" rows="2" maxlength="400" placeholder="Le quai est-il libre à 14 h ?"></textarea>
+          <button type="submit" id="send" disabled>Simuler l’envoi</button>
+        </form>
+      </section>
+    </div>
+    <footer><span>La fiche ne change pas quand vous écrivez.</span><button class="plain" id="reset">Réinitialiser la démo</button></footer>
+  </main>
+</body>
+</html>
